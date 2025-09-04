@@ -25,15 +25,15 @@ Start the MCP server:
 
 ```bash
 # Using the command-line entry point
-mcp-flight-search --connection_type http
+mcp-flight-search
 
 # Or run directly
-python main.py --connection_type http
+python main.py
 ```
 
 You can also specify a custom port:
 ```bash
-python main.py --connection_type http --port 5000
+python main.py --port 5000
 ```
 
 ## Environment Variables
